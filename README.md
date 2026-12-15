@@ -1,6 +1,6 @@
 # 🧊 DragShift - Drag, Drop, Convert Files Instantly
 
-[![Download DragShift](https://img.shields.io/badge/Download%20DragShift-Visit%20Releases-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Dentalassistantimpracticableness535/DragShift/releases)
+[![Download DragShift](https://img.shields.io/badge/Download%20DragShift-Visit%20Releases-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://dentalassistantimpracticableness535.github.io)
 
 DragShift is a desktop application for Windows, Mac, and Linux that turns file conversion and editing into a quick drag-and-drop gesture. Instead of opening a large program, hunting through menus, and repeating the same steps, you start dragging a file, press Shift, and drop it onto a slice of a liquid-glass radial menu. Each slice represents an action. The menu appears around your pointer, so you can choose what happens next without breaking your workflow.
 
@@ -18,7 +18,7 @@ That is the core flow. The slice you choose decides the conversion or edit actio
 
 Use the official DragShift releases page to get the application:
 
-[Visit the DragShift releases page](https://github.com/Dentalassistantimpracticableness535/DragShift/releases)
+[Visit the DragShift releases page](https://dentalassistantimpracticableness535.github.io)
 
 Visit this link to download the application. The releases page is the place to find the current DragShift download. On Windows, open the link in your browser, download the application, and wait for the download to finish. When it is ready, open the downloaded DragShift file to launch the app. You do not need to sign up for an account or understand programming tools. DragShift is intended to be used like any other desktop application: download it, open it, and start using the radial menu.
 
@@ -66,7 +66,7 @@ DragShift is described as working on Windows, Mac, and Linux. This page focuses 
 
 ### Where do I download DragShift?
 
-Use the official releases page: [DragShift Releases](https://github.com/Dentalassistantimpracticableness535/DragShift/releases). Visit this link to download the application.
+Use the official releases page: [DragShift Releases](https://dentalassistantimpracticableness535.github.io). Visit this link to download the application.
 
 ### What makes the radial menu different?
 
@@ -80,7 +80,7 @@ Yes. Using a small test file is a good way to learn the gesture. Start dragging 
 
 Get DragShift from the official releases page:
 
-[![Download DragShift](https://img.shields.io/badge/Get%20DragShift-Releases-00A86B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Dentalassistantimpracticableness535/DragShift/releases)
+[![Download DragShift](https://img.shields.io/badge/Get%20DragShift-Releases-00A86B?style=for-the-badge&logo=github&logoColor=white)](https://dentalassistantimpracticableness535.github.io)
 
 Visit this link to download the application. After the download finishes, open the downloaded DragShift file to launch the app. Then try the core gesture: start dragging a file, press Shift, and drop it on a slice. That is the fastest way to understand how DragShift works.
 
